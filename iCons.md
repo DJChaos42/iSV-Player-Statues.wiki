@@ -20,7 +20,7 @@ Information regarding the iSV SMP shop iCons can be found here.
 
 # Recent Changes
 ## New Location
-The old shop was feeling a bit cramped, so we have relocated to X Y in the basement of Bloom Mall. This will let us add a second statue dispenser, as well as some other new features. You also won't have to watch DJ scurry around in the darkness like a goblin while he's restocking any more.
+The old shop was feeling a bit cramped, so we have relocated to 939 1786 in the basement of Bloom Mall. This will let us add a second statue dispenser, as well as some other new features. You also won't have to watch DJ scurry around in the darkness like a goblin while he's restocking any more.
 
 ## Daily Limit
 In order to discourage overspending and allow more players a chance to use the shop, a daily limit is being imposed. Currently each player is only allowed to use the shop 10 times per day, although that number may change depending on feedback. There is a way to earn more daily uses, which will be explained later.
