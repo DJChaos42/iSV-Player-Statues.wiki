@@ -2,7 +2,9 @@ Information regarding the iSV SMP shop iCons can be found here.
 
 # Current rates
 3 Diamonds = 1 roll
+
 12 Diamonds = 5 rolls
+
 1 Statue Token = 1 roll
 
 ***
