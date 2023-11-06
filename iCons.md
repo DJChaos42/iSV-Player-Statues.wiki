@@ -10,8 +10,11 @@ Information regarding the iSV SMP shop iCons can be found here.
 
 ## Token Exchange
 3 ★1 statues = 1 token
+
 2 ★2 statues = 1 token
+
 1 ★3 statue = 1 token
+
 1 ★4 statue = 3 tokens
 
 ***
@@ -30,7 +33,7 @@ Information regarding the iSV SMP shop iCons can be found here.
 The old shop was feeling a bit cramped, so we have relocated to 939 1786 in the basement of Bloom Mall. This will let us add a second statue dispenser, as well as some other new features. You also won't have to watch DJ scurry around in the darkness like a goblin while he's restocking any more.
 
 ## Daily Limit
-In order to discourage overspending and allow more players a chance to use the shop, a daily limit is being imposed. Currently each player is only allowed to use the shop 10 times per day, although that number may change depending on feedback. There is a way to earn more daily uses, which will be explained later.
+In order to discourage overspending and allow more players a chance to use the shop, a daily limit is being imposed. Currently each player is only allowed to use the shop 10 times per day, although that number may change depending on feedback. There is a way to earn more daily uses, which will be explained later. This limit resets at midnight PST (the same time as the server restart)
 
 ## Price Decrease
 To compensate for the new daily limit, prices have been decreased. It now costs 3 diamonds to use the shop once, and 12 diamonds to use it 5 times. Remember that each of these counts toward your daily limit, so players who pay for five uses can only do so twice per day.
