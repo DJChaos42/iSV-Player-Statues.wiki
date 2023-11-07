@@ -1,5 +1,8 @@
 Information regarding the iSV SMP shop iCons can be found here.
 
+## [Statue Application Form](https://forms.gle/nZpefRkMzJ3SDh2u5)
+iSV players may fill out this form to have a statue added to the resource pack.
+
 # Current rates
 ## Statue machines
 3 Diamonds = 1 roll
